@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://living1004.com/sitemap.xml
